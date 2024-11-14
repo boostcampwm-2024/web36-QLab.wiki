@@ -14,6 +14,7 @@
 ---
 
 ### 📄 명세/문서
+- [아키텍처 구조](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EA%B5%AC%EC%A1%B0)
 - [API 설계](https://github.com/boostcampwm-2024/web36-QLab/wiki/API-%EC%84%A4%EA%B3%84)
 - [Error 명세](https://github.com/boostcampwm-2024/web36-QLab/wiki/Error-%EB%AA%85%EC%84%B8)
 - [ERD](https://github.com/boostcampwm-2024/web36-QLab/wiki/ERD)
