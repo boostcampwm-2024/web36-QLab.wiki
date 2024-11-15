@@ -1,7 +1,9 @@
 ![Android Expanded - 1](https://github.com/user-attachments/assets/8e6c6b08-52ad-4763-be93-db58d1d7f488)
 ## 소개
 [팀원소개](https://github.com/boostcampwm-2024/web36-QLab/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
+
 [프로젝트 개요](https://github.com/boostcampwm-2024/web36-QLab/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
+
 [기획서](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## 규칙
