@@ -30,7 +30,7 @@
 | [테이블 전체 조회](https://www.notion.so/13062570e7c4801985dec166d29a8517?pvs=4)  | `GET`   | /api/tables  |
 | [테이블 조회](https://www.notion.so/14162570e7c4806aa5f7f8bc2b5d9f36?pvs=4)  | `GET`   | /api/tables/:tableName  |
 
-
+<br>
 
 ### RECORD
 | Name | HTTP | URI |
