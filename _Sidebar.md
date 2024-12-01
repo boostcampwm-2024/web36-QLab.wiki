@@ -15,6 +15,9 @@
 
 ###  💡 핵심기능 구현 방법
 
+- [유저와 DB 연결 방법](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%9C%A0%EC%A0%80%EC%99%80-DB%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%97%B0%EA%B2%B0%EB%90%98%EB%82%98%EC%9A%94%3F)
+
+
 ---
 
 ### 📄 명세/문서
