@@ -138,6 +138,10 @@ Query를 연습하고 싶은데, DB 환경세팅이 너무 어렵고 많은 시�
 
 - 제한된 서버 환경에서도 최대한 독립적인 실행 환경을 제공하기 위한 개선 과정
 
+> [인터셉터로 관심사 분리하기](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0%EB%A1%9C-%EA%B4%80%EC%8B%AC%EC%82%AC-%EB%B6%84%EB%A6%AC%ED%95%98%EA%B8%B0)
+
+- 인터셉터를 이용하여 유저 DB 커넥션 관리 코드 개선
+
 <br>
 <br>
 
