@@ -1,4 +1,3 @@
-# 프로젝트 핵심 경험 - 장승훈(BE)
 > 💡 본 문서는 노션에 최적화되어 보실 수 있습니다. [링크](https://spiffy-centipede-875.notion.site/BE-b206cc0accd44f40bcdaaf304c02afad)
 
 안녕하세요. **Q-Lab** 백엔드 개발자, 장승훈입니다.
