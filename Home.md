@@ -29,10 +29,8 @@
 쉽고 빠르게 쿼리를 연습할 수 없을까? 🤔
 Query를 연습하고 싶은데, DB 환경세팅이 너무 어렵고 많은 시간이 소요되네...
 ```
-- 조건에 맞는 300만건의 데이터는 어떻게 생성하지?
-  - 복잡한 프로시저 작성..
-  - 직접 코드로 구현하여 작업..
-- 쿼리만 빠르게 실행하고 싶은데 복잡한 DB 환경세팅에 너무 많은 시간이 소요
+- 조건에 맞는 300만건의 데이터는 어떻게 생성하지? (복잡한 프로시저 작성, js코드 구현하여 작업)
+- 쿼리만 빠르데 실행하고 싶은데 복잡한 DB 환경세팅에 너무 많은 시간이 소요됨
 - 이전에 실행한 쿼리들의 시간을 비교하는게 어려움
 
 <br>
@@ -79,6 +77,36 @@ Query를 연습하고 싶은데, DB 환경세팅이 너무 어렵고 많은 시�
 <div align="center">
    <img alt="erd page" src="https://github.com/user-attachments/assets/667376f1-867b-4bae-bdc1-9e7df8654695">
 </div>
+
+<br>
+<br>
+
+## 핵심경험 (FE)
+> [FE 프로젝트 핵심 경험](https://github.com/boostcampwm-2024/web36-QLab/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%95%B5%EC%8B%AC-%EA%B2%BD%ED%97%98-%E2%80%90-%EA%B9%80%EB%8B%A4%EC%98%81(FE)) : 상세한 프로젝트 핵심 경험은 해당 링크에서 확인하실 수 있습니다.
+
+### **핵심 경험 요약**
+- `1주차`: 서비스 설계, 작업 관리(플래닝 포커), GitHub 협업 전략.
+- `2주차`: React Query 도입, API 설계와 모킹(`axios-mock-adapter` 활용).
+- `3~5주차`: Sub-key 활용, 상태 관리 최적화, 비즈니스 로직 커스텀 훅 분리.
+- `6주차`: 코드 리팩토링 및 최적화.
+
+### 주요 트러블슈팅
+> [성급한 추상화 (feat. useCustomMutation)](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%84%B1%EA%B8%89%ED%95%9C-%EC%B6%94%EC%83%81%ED%99%94-(feat.-useCustomMutation))
+
+- 커스텀 훅(useCustomMutation) 작성 후 범용성과 유연성 부족으로 불편함 발생
+- 추상화는 반복된 코드 속 공통점을 충분히 파악한 뒤 이점이 있는 경우 진행해야한다는 교훈을 얻음
+
+  
+> [상태는 대체 어디에…](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%83%81%ED%83%9C%EB%8A%94-%EB%8C%80%EC%B2%B4-%EC%96%B4%EB%94%94%EC%97%90%E2%80%A6)
+
+- 부모에서 포커스 상태를 관리하자 자식 컴포넌트 전체가 리렌더링되어 깜빡이는 현상 발생
+- 상태는 최대한 사용하는 컴포넌트에 두어 불필요한 리렌더링을 방지해야한다는 교훈을 얻음
+
+  
+> [React의 고유한 key](https://github.com/boostcampwm-2024/web36-QLab/wiki/React%EC%9D%98-%EA%B3%A0%EC%9C%A0%ED%95%9C-key)
+
+- new Date().getTime()으로 생성한 키를 사용해 React의 key 경고 발생.
+- 서버에서 생성된 ID 사용. 서버 ID가 없을 경우, UUID와 객체 문자열 변환을 조합해 고유 키 생성.
 
 <br>
 <br>
