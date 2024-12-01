@@ -23,6 +23,7 @@
 ###  💡 트러블 슈팅 및 개발 문서
 
 #### FE
+- [플레닝 포커로 작업의 메타인지 높여나가기](https://github.com/boostcampwm-2024/web36-QLab/wiki/%ED%94%8C%EB%A0%88%EB%8B%9D-%ED%8F%AC%EC%BB%A4%EB%A1%9C-%EC%9E%91%EC%97%85%EC%9D%98-%EB%A9%94%ED%83%80%EC%9D%B8%EC%A7%80-%EB%86%92%EC%97%AC%EB%82%98%EA%B0%80%EA%B8%B0)
 
 #### BE
 - [사용자의 쿼리 실행환경은 어떻게 관리되나요?](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%9C%A0%EC%A0%80%EC%99%80-DB%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%97%B0%EA%B2%B0%EB%90%98%EB%82%98%EC%9A%94%3F)
