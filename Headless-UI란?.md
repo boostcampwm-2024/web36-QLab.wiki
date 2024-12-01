@@ -9,7 +9,7 @@
 
 ## shadcn-ui
 
-> https://ui.shadcn.com/
+> https://ui.shadcn.com/  
 **React 및 Tailwind CSS를 사용해 디자인 시스템과 UI 컴포넌트를 구성하는 도구**
 > 
 - headless UI의 일종
