@@ -43,9 +43,9 @@ Query를 연습하고 싶은데, DB 환경세팅이 너무 어렵고 많은 시�
 - 쉘 단위로 쿼리를 작성하고 실행해서 결과를 볼 수 있어요.
 - 생성된 테이블은 우측 창에서 정보를 실시간으로 확인할 수 있어요.
 
-<div align="center">
-  <img alt="main page" src="https://github.com/user-attachments/assets/d7c1ed41-8c97-4ff8-836b-e2e82f3398d0">
-</div>
+![쿼리 실행 : 테이블 보기](https://github.com/user-attachments/assets/1c87bdfb-ecf9-43c6-84b5-28cd6365393b)
+
+
 
 <br>
 <br>
@@ -53,10 +53,8 @@ Query를 연습하고 싶은데, DB 환경세팅이 너무 어렵고 많은 시�
 ### 테이블 생성/수정 쿼리를 간편하게 만들어보세요.
 > 테이블을 GUI를 통해 조작해 손쉽게 테이블 생성/수정 쿼리를 만들 수 있어요.
 
-<div align="center">
-  <img alt="erd page" src="https://github.com/user-attachments/assets/a56afc1b-7b10-4ac0-b3d0-22d777608b8b">
-  <img alt="erd page" src="https://github.com/user-attachments/assets/11343f5f-5aad-4e44-9168-f04d2f9b9314">
-</div>
+![테이블 생성 수정 쿼리 만들기](https://github.com/user-attachments/assets/c18e9631-90a1-4295-b32c-c0a74eadcfff)
+
 
 <br>
 <br>
@@ -64,9 +62,8 @@ Query를 연습하고 싶은데, DB 환경세팅이 너무 어렵고 많은 시�
 ### 랜덤 레코드를 쉽게 추가해보세요.
 > 레코드 조건을 설정하면, 해당 설정에 맞는 대량의 레코드를 간편하게 추가할 수 있어요.
 
-<div align="center">
-   <img alt="erd page" src="https://github.com/user-attachments/assets/30f5a243-816a-40a9-9921-0645488f7f26">
-</div>
+![랜덤 데이터 추가](https://github.com/user-attachments/assets/219b7fe9-6daa-45e1-b493-2fa53be9411a)
+
 
 <br>
 <br>
@@ -74,9 +71,8 @@ Query를 연습하고 싶은데, DB 환경세팅이 너무 어렵고 많은 시�
 ### 예시 쿼리를 추가할 수 있어요.
 > 쿼리를 잘 몰라도, 간편하게 예시 쿼리를 추가할 수 있어요.
 
-<div align="center">
-   <img alt="erd page" src="https://github.com/user-attachments/assets/667376f1-867b-4bae-bdc1-9e7df8654695">
-</div>
+![예시 쿼리 넣기](https://github.com/user-attachments/assets/2c1a2eae-fec5-4e17-ac07-3ada90800044)
+
 
 <br>
 <br>
@@ -107,7 +103,6 @@ Query를 연습하고 싶은데, DB 환경세팅이 너무 어렵고 많은 시�
 
 - new Date().getTime()으로 생성한 키를 사용해 React의 key 경고 발생.
 - 서버에서 생성된 ID 사용. 서버 ID가 없을 경우, UUID와 객체 문자열 변환을 조합해 고유 키 생성.
-
 <br>
 <br>
 
@@ -141,9 +136,6 @@ Query를 연습하고 싶은데, DB 환경세팅이 너무 어렵고 많은 시�
 > [인터셉터로 관심사 분리하기](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0%EB%A1%9C-%EA%B4%80%EC%8B%AC%EC%82%AC-%EB%B6%84%EB%A6%AC%ED%95%98%EA%B8%B0)
 
 - 인터셉터를 이용하여 유저 DB 커넥션 관리 코드 개선
-
-<br>
-<br>
 
 ## 기술 스택
 
