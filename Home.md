@@ -20,8 +20,6 @@
 
 [API 설계](https://github.com/boostcampwm-2024/web36-QLab/wiki/API-설계)
 
-[ERROR 명세](https://github.com/boostcampwm-2024/web36-QLab/wiki/ERROR-명세)
-
 [ERD](https://github.com/boostcampwm-2024/web36-QLab/wiki/ERD)
 
 [개발 계획](https://github.com/boostcampwm-2024/web36-QLab/wiki/개발-계획)
