@@ -15,7 +15,7 @@
 
 ### 😀 개인별 핵심 경험
 - [프로젝트 핵심 경험 - 김다영(FE)]()
-
+- [프로젝트 핵심 경험 - 오민택(BE)](https://github.com/boostcampwm-2024/web36-QLab/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%95%B5%EC%8B%AC-%EA%B2%BD%ED%97%98%E2%80%90%EC%98%A4%EB%AF%BC%ED%83%9D(BE))
 ---
 
 ###  💡 트러블 슈팅 및 개발 문서
