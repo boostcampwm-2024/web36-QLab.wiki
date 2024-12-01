@@ -30,7 +30,7 @@
     
     Redis, Docker와 같은 기술 스택을 사용하는 근거를 직접 판단하고, 사용하는 경험을 하였습니다.
     
-    - [세션 관리를 위한 Redis 활용]()
+    - [세션 관리를 위한 Redis 활용](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%84%B8%EC%85%98-%EA%B4%80%EB%A6%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-Redis-%ED%99%9C%EC%9A%A9)
 
 - **프레임워크의 동작 방식**
     
