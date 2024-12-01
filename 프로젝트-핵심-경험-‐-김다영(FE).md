@@ -56,7 +56,7 @@
 5주간 진행된 프로젝트를 요약하자면 아래와 같습니다. 상세한 경험은 각 주차별 페이지에서 확인할 수 있습니다.
 | 주차 | 경험 | 상세 페이지 |
 | --- | --- | --- |
-| 1주차 | 프로젝트 기획 , 일정 수립, 디자인, 협업 전략 수립, 기술 스텍 선정 | [Week1](https://www.notion.so/Week1-ef7ec5bac0a54607b0bf03e22cd16153?pvs=21)  |
+| 1주차 | 프로젝트 기획 , 일정 수립, 디자인, 협업 전략 수립, 기술 스텍 선정 | [Week1](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EA%B9%80%EB%8B%A4%EC%98%81%E2%80%90-1%EC%A3%BC%EC%B0%A8-%EA%B2%BD%ED%97%98)  |
 | 2주차 | api 설계 , 기술 스택 정하기, 서버 상태 학습, react query 적용 | [Week2](https://www.notion.so/Week2-285447bd07924cc19dd2cb216ae1313b?pvs=21)  |
 | 3~5주차 | 기능 집중 구현 | [Week 3~5](https://www.notion.so/Week-3-5-db06dd8397d346a1977a03ff3acc83e9?pvs=21)  |
 | 6주차 | 리팩토링 | [Week 6](https://www.notion.so/Week-6-dbd0d6ef295d4cbf96d4898909b3b951?pvs=21)  |
