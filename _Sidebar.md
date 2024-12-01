@@ -23,7 +23,7 @@
 ###  💡 트러블 슈팅 및 개발 문서
 
 #### FE
-- [플레닝 포커로 작업의 메타인지 높여나가기](https://github.com/boostcampwm-2024/web36-QLab/wiki/%ED%94%8C%EB%A0%88%EB%8B%9D-%ED%8F%AC%EC%BB%A4%EB%A1%9C-%EC%9E%91%EC%97%85%EC%9D%98-%EB%A9%94%ED%83%80%EC%9D%B8%EC%A7%80-%EB%86%92%EC%97%AC%EB%82%98%EA%B0%80%EA%B8%B0)
+- [플레닝 포커로 메타인지 높이기](https://github.com/boostcampwm-2024/web36-QLab/wiki/%ED%94%8C%EB%A0%88%EB%8B%9D-%ED%8F%AC%EC%BB%A4%EB%A1%9C-%EC%9E%91%EC%97%85%EC%9D%98-%EB%A9%94%ED%83%80%EC%9D%B8%EC%A7%80-%EB%86%92%EC%97%AC%EB%82%98%EA%B0%80%EA%B8%B0)
 - [성급한 추상화 (feat. useCustomMutation)](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%84%B1%EA%B8%89%ED%95%9C-%EC%B6%94%EC%83%81%ED%99%94-(feat.-useCustomMutation))
 - [React의 고유한 key](https://github.com/boostcampwm-2024/web36-QLab/wiki/React%EC%9D%98-%EA%B3%A0%EC%9C%A0%ED%95%9C-key)
 - [상태는 대체 어디에…](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%83%81%ED%83%9C%EB%8A%94-%EB%8C%80%EC%B2%B4-%EC%96%B4%EB%94%94%EC%97%90%E2%80%A6)
