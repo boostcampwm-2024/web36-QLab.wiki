@@ -22,8 +22,6 @@
 
 [ERD](https://github.com/boostcampwm-2024/web36-QLab/wiki/ERD)
 
-[개발 계획](https://github.com/boostcampwm-2024/web36-QLab/wiki/개발-계획)
-
 ## 기록
 
 [회의록](https://github.com/boostcampwm-2024/web36-QLab/wiki/회의록)
