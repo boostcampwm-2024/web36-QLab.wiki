@@ -24,11 +24,23 @@
 
 #### FE
 - [플레닝 포커로 작업의 메타인지 높여나가기](https://github.com/boostcampwm-2024/web36-QLab/wiki/%ED%94%8C%EB%A0%88%EB%8B%9D-%ED%8F%AC%EC%BB%A4%EB%A1%9C-%EC%9E%91%EC%97%85%EC%9D%98-%EB%A9%94%ED%83%80%EC%9D%B8%EC%A7%80-%EB%86%92%EC%97%AC%EB%82%98%EA%B0%80%EA%B8%B0)
+- [성급한 추상화 (feat. useCustomMutation)](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%84%B1%EA%B8%89%ED%95%9C-%EC%B6%94%EC%83%81%ED%99%94-(feat.-useCustomMutation))
+- [React의 고유한 key](https://github.com/boostcampwm-2024/web36-QLab/wiki/React%EC%9D%98-%EA%B3%A0%EC%9C%A0%ED%95%9C-key)
+- [상태는 대체 어디에…](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%83%81%ED%83%9C%EB%8A%94-%EB%8C%80%EC%B2%B4-%EC%96%B4%EB%94%94%EC%97%90%E2%80%A6)
 
 #### BE
 - [사용자의 쿼리 실행환경은 어떻게 관리되나요?](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%EC%BF%BC%EB%A6%AC-%EC%8B%A4%ED%96%89%ED%99%98%EA%B2%BD%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B4%80%EB%A6%AC%EB%90%98%EB%82%98%EC%9A%94%3F)
 - [유저의 무한한 데이터삽입은 어떻게 제한시키나요?](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%9C%A0%EC%A0%80%EC%9D%98-%EB%AC%B4%ED%95%9C%ED%95%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%82%BD%EC%9E%85%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A0%9C%ED%95%9C%EC%8B%9C%ED%82%A4%EB%82%98%EC%9A%94%3F)
 - [대용량 랜덤 데이터는 어떤 방식으로 삽입되나요?](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%9E%9C%EB%8D%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%82%BD%EC%9E%85%EB%90%98%EB%82%98%EC%9A%94%3F)
+
+---
+
+###  📚 학습 문서
+
+#### FE
+- [프론트엔드 디자인 변천사](https://github.com/boostcampwm-2024/web36-QLab/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%EB%B3%80%EC%B2%9C%EC%82%AC)
+- [상태의 분리](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%83%81%ED%83%9C%EC%9D%98-%EB%B6%84%EB%A6%AC)
+- [React‐Query 기본 개념](https://github.com/boostcampwm-2024/web36-QLab/wiki/React%E2%80%90Query-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
 
 ---
 
