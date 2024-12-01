@@ -49,7 +49,6 @@
 - [아키텍처 구조](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EA%B5%AC%EC%A1%B0)
 - [API 설계](https://github.com/boostcampwm-2024/web36-QLab/wiki/API-%EC%84%A4%EA%B3%84)
 - [ERD](https://github.com/boostcampwm-2024/web36-QLab/wiki/ERD)
-- [개발 계획](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D)
 
 ---
 
