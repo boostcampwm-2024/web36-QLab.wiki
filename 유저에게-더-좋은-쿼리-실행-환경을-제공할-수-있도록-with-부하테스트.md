@@ -1,6 +1,6 @@
 ## 좋은 쿼리 실행 환경이란 무엇인가
 
-쿼리를 테스트해볼때 가장 중요한게 보는 지표는 당연 실행속도이다.  
+쿼리를 테스트해볼때 가장 중요하게 보는 지표는 당연 실행속도이다.  
 
 이 실행속도가 쿼리외 다른 원인에 의해 느려진다면 이는 정확한 테스트를 할 수가 없게된다.
 
@@ -8,7 +8,7 @@ QLab은 사용자 쿼리 실행시간을 응답값으로 알려준다.
 
 <img src="https://github.com/user-attachments/assets/9d4a46d0-3777-4abf-97c7-84acfc87e5e5" width="700">
 
-MySQL내에서 직접 측정하는데 자세한 내용은 해당 링크에 있다.  
+MySQL내에서 쿼리 실행시간을 측정한 결과를 반환하는데 자세한 내용은 아래 링크에 있다.  
 
 [쿼리 실행시간 측정 방법](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%EC%BF%BC%EB%A6%AC-%EC%8B%A4%ED%96%89%ED%99%98%EA%B2%BD%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B4%80%EB%A6%AC%EB%90%98%EB%82%98%EC%9A%94%3F)
 
