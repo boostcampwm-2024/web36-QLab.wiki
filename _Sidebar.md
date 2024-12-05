@@ -11,7 +11,7 @@
 
 ---
 
-### 📦 프로젝트 구축
+### 📦 프로젝트 기술과 환경
 
 - [개발 환경](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 - [기술 스택](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
