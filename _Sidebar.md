@@ -7,7 +7,6 @@
 ### 💬 규칙
 - [그라운드 룰](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [깃허브 컨벤션](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [인프라는 어떻게 관리 했나요?](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B4%80%EB%A6%AC%ED%96%88%EB%82%98%EC%9A%94%3F)
 
 ---
 
