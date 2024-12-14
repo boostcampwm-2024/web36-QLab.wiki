@@ -55,6 +55,8 @@
 - [상태의 분리](https://github.com/boostcampwm-2024/web36-QLab/wiki/%EC%83%81%ED%83%9C%EC%9D%98-%EB%B6%84%EB%A6%AC)
 - [React‐Query 기본 개념](https://github.com/boostcampwm-2024/web36-QLab/wiki/React%E2%80%90Query-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
 
+#### BE
+- [nest js 요청 생명주기](https://github.com/boostcampwm-2024/web36-QLab/wiki/nest-js-request-life-cycle)
 ---
 
 
