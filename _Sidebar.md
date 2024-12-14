@@ -56,7 +56,7 @@
 - [React‐Query 기본 개념](https://github.com/boostcampwm-2024/web36-QLab/wiki/React%E2%80%90Query-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
 
 #### BE
-- [nest js 요청 생명주기](https://github.com/boostcampwm-2024/web36-QLab/wiki/nest-js-request-life-cycle)
+- [NestJs 요청 생명주기](https://github.com/boostcampwm-2024/web36-QLab/wiki/nest-js-request-life-cycle)
 ---
 
 
