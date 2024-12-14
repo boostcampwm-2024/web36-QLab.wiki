@@ -31,7 +31,9 @@ Exception Filter | 예외 대한 응답 처리 | 예외 대한 응답 처리 | �
 <li>요청의 헤더나 본문을 확인</li>
 <li>특정 경로에 대한 접근 권한을 사전 처리하는 경우.</li>
 </ul>
-<pre><code class="language-jsx">@Injectable()
+
+```ts
+@Injectable()
 export class LoggerMiddleware implements NestMiddleware {
   use(req: Request, res: Response, next: Function) {
     console.log('Request...', req.method, req.path);
@@ -49,7 +51,7 @@ export class AppModule implements NestModule {
       .forRoutes('cats');
   }
 }
-</code></pre>
+```
 <h3><strong>Middleware에서 next()를 호출하는 이유</strong></h3>
 <p>Middleware는 요청을 처리한 뒤, 다음 미들웨어나 라우트 핸들러로 요청을 넘기기 위해 next() 메서드를 명시적으로 호출해야 합니다. 이는 Express/Fastify 기반 프레임워크의 미들웨어 체인 구조에서 비롯된 설계입니다.</p>
 <p>반면, Guard, Pipe, Interceptor와 같은 NestJS 컴포넌트는 요청 흐름이 자동으로 제어되기 때문에 next()를 호출하지 않아도 다음 단계로 요청이 넘어갑니다. 이는 NestJS가 이러한 컴포넌트를 추상화하여 NestJS 내부 흐름 체인에서 자동으로 처리하기 때문입니다.</p>
@@ -80,7 +82,9 @@ export class AppModule implements NestModule {
 <ul>
 <li>JWT 토큰을 확인하여 요청을 허용하거나 특정 사용자의 역할에 따라 라우트에 접근을 허용하는 경우.</li>
 </ul>
-<pre><code class="language-tsx">@Injectable()
+
+```ts
+@Injectable()
 export class RoleGuard implements CanActivate {
   canActivate(
     context: ExecutionContext,
@@ -97,7 +101,7 @@ export class CatsController {
     return 'This action returns cats for admin users only';
   }
 }
-</code></pre>
+```
 <p>Guard는 ExecutionContext라는 객체를 인자값으로 받게됩니다.</p>
 <h3>ExecutionContext</h3>
 <p>NestJS에서 ExecutionContext는 요청/응답 흐름과 관련된 실행 정보를 제공하는 인터페이스이며 현재 실행 중인 요청의 컨텍스트 정보를 제공합니다.</p>
@@ -120,7 +124,9 @@ export class CatsController {
 <li>데이터 포맷 변경</li>
 <li>응답에 특정 값을 추가하거나 실행 시간 측정.</li>
 </ul>
-<pre><code class="language-tsx">@Injectable()
+
+```ts
+@Injectable()
 export class LoggingInterceptor implements NestInterceptor {
   intercept(context: ExecutionContext, next: CallHandler): Observable&lt;any&gt; {
     console.log('Before...');
@@ -136,7 +142,8 @@ export class LoggingInterceptor implements NestInterceptor {
 
 @UseInterceptors(LoggingInterceptor)
 export class CatsController {}
-</code></pre>
+```
+
 <h3><strong>Observable in Interceptor</strong></h3>
 <p>NestJS의 Interceptor는 RxJS Observable 객체를 반환하며, 이를 통해 컨트롤러의 반환값을 가로채고 추가 작업을 수행할 수 있습니다.</p>
 <p>Interceptor는 컨트롤러의 반환값을 Observable 데이터 스트림으로 감싸 여러 RxJS 연산자를 사용하여 데이터를 변환하거나 에러를 처리하고, 비동기 작업을 수행할 수 있게 합니다.</p>
@@ -169,14 +176,14 @@ export class CatsController {}
 <li>데이터 변환</li>
 <li>DTO(데이터 전송 객체) 적용.</li>
 </ul>
-<pre><code class="language-jsx">@Injectable()
+```ts
 export class ValidationPipe implements PipeTransform {
   transform(value: any, metadata: ArgumentMetadata) {
     if (typeof value !== 'string') throw new BadRequestException('Validation failed');
     return value;
   }
 }
-</code></pre>
+```
 <h2><strong>Exception Filter (예외 필터)</strong></h2>
 <p><strong>용도</strong></p>
 <ul>
@@ -190,7 +197,9 @@ export class ValidationPipe implements PipeTransform {
 <ul>
 <li>500에러 발생시 response body 포맷팅</li>
 </ul>
-<pre><code class="language-tsx">@Catch()
+
+```ts
+@Catch()
 export class ExceptionHandler implements ExceptionFilter {
   catch(error: any, host: ArgumentsHost) {
     const { getResponse } = host.switchToHttp();
@@ -203,7 +212,8 @@ export class ExceptionHandler implements ExceptionFilter {
     });
   }
 }
-</code></pre>
+```
+
 <p><strong>레퍼런스</strong></p>
 <p><a href="https://docs.nestjs.com/faq/request-lifecycle">https://docs.nestjs.com/faq/request-lifecycle</a></p>
 <!-- notionvc: 6c2dac06-bb4a-414c-8664-c8dfb5fd4ace -->
