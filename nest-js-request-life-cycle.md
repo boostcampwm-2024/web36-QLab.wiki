@@ -12,7 +12,6 @@ Pipe | 데이터 변형 및 유효성 검사 | 유효성 검사,데이터 변환
 Exception Filter | 예외 대한 응답 처리 | 예외 대한 응답 처리 | 응답 인터셉터 후
 
 
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/901251a3-9810-4034-9af3-e852bc418050/862eeae7-b621-4526-aff3-7c376d59e228/image.png" alt="image.png"></p>
 <h2><strong>Middleware (미들웨어)</strong></h2>
 <p><strong>용도</strong></p>
 <ul>
