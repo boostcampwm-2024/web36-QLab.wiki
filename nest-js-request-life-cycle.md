@@ -149,7 +149,7 @@ export class CatsController {}
 <p>주로 사용되는 연산자는 다음과 같습니다.</p>
 <p><strong>map</strong></p>
 <ul>
-<li>****컨트롤러의 반환값(Observable 데이터)을 변환하거나, 특정 구조로 포맷팅할 때 사용됩니다.</li>
+<li>컨트롤러의 반환값(Observable 데이터)을 변환하거나, 특정 구조로 포맷팅할 때 사용됩니다.</li>
 </ul>
 <p><strong>tap</strong></p>
 <ul>
@@ -175,6 +175,7 @@ export class CatsController {}
 <li>데이터 변환</li>
 <li>DTO(데이터 전송 객체) 적용.</li>
 </ul>
+
 ```ts
 export class ValidationPipe implements PipeTransform {
   transform(value: any, metadata: ArgumentMetadata) {
@@ -183,6 +184,7 @@ export class ValidationPipe implements PipeTransform {
   }
 }
 ```
+
 <h2><strong>Exception Filter (예외 필터)</strong></h2>
 <p><strong>용도</strong></p>
 <ul>
